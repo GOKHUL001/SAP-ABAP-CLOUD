@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Definition for user details'
+define service Zsb_M301_V2_user_dev {
+  expose ZC_AM301_USER;
+  expose ZC_AM301_USER_DEV;
+}
